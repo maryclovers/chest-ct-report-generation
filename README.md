@@ -1,6 +1,6 @@
 # Structured radiology report generation from 3D chest CT
 
-MSc dissertation, University of Hull, 2026. Supervised by Dr Eva Sousa.
+MSc dissertation, University of Hull, 2026. Supervised by Mrs Eva Sousa.
 Full title: *Structured Radiology Report Summarisation from Chest CT Using RadGenome-ChestCT.*
 
 I built a vision-language pipeline that takes a 3D chest CT scan and writes a structured, region-by-region radiology report. I then tested whether the model was actually reading the scan. It was not: a version trained on blank images scored in the same range (0.09 to 0.12 BLEU-4) as every real image encoder, so the scores were coming from the language model, not from the CT. This repository contains the full study, including the controls that exposed it.
