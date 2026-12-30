@@ -1,4 +1,4 @@
-# Structured radiology report generation from 3D chest CT
+# Chest CT Report Generation
 
 MSc dissertation, University of Hull, 2026. Supervised by Mrs Eva Sousa.
 Full title: *Structured Radiology Report Summarisation from Chest CT Using RadGenome-ChestCT.*
